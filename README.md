@@ -1,7 +1,7 @@
 # Welcome to OHPP Discussions
 
 [Join the conversation](https://github.com/orgs/ohpp-org/discussions) about the Open Human Participation Protocol.
-Start with the [public guide](https://itsrobbie.github.io/open-human-participation-protocol/) or the [specification](https://github.com/itsrobbie/open-human-participation-protocol/blob/main/docs/04-specification/README.md).
+Start with the [public guide](https://ohpp-org.github.io/protocol/) or the [specification](https://github.com/ohpp-org/protocol/blob/main/docs/04-specification/README.md).
 
 ## Where to start
 
@@ -20,6 +20,6 @@ Use fictional examples. Remove personal data, tokens and private logs before pos
 4. When work is specific enough, link the discussion to an issue where enabled or a pull request where external contributions are accepted. Link back so readers can follow progress.
 
 For triage, point duplicate questions to the existing answer and keep shared design decisions in the original thread.
-The protocol repository is closed to external pull requests. Discussion alone cannot change the specification. During the transition the [original repository](https://github.com/itsrobbie/open-human-participation-protocol) remains authoritative for the protocol and roadmap.
+The protocol repository is closed to external pull requests. Discussion alone cannot change the specification. The [protocol repository](https://github.com/ohpp-org/protocol) is authoritative for the protocol and roadmap.
 
 See the [contribution guide](https://github.com/ohpp-org/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/ohpp-org/.github/blob/main/CODE_OF_CONDUCT.md).

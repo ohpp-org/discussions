@@ -8,8 +8,8 @@ from urllib.parse import unquote, urlsplit
 
 ROUTES = {
     "conversation": "https://github.com/orgs/ohpp-org/discussions",
-    "public guide": "https://itsrobbie.github.io/open-human-participation-protocol/",
-    "specification": "https://github.com/itsrobbie/open-human-participation-protocol/blob/main/docs/04-specification/README.md",
+    "public guide": "https://ohpp-org.github.io/protocol/",
+    "specification": "https://github.com/ohpp-org/protocol/blob/main/docs/04-specification/README.md",
     "security policy": "https://github.com/ohpp-org/.github/blob/main/SECURITY.md",
 }
 README = Path("README.md")
